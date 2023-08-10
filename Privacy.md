@@ -1,0 +1,1 @@
+Everything app does is offline and on your device
